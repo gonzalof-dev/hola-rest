@@ -1,6 +1,6 @@
 #Importar tanto APIrouter como construir saludo
 from fastapi import APIRouter
-from app.services.saludo import construir_saludo
+from app.services.saludo_service import construir_saludo
 
 #Creamos el router
 router = APIRouter()
