@@ -1,0 +1,6 @@
+# Entorno virtual de Python (se puede regenerar, no se sube)
+.venv/
+# Cachés que genera Python al ejecutar
+__pycache__/
+# Secretos: contraseñas y claves, NUNCA al repositorio
+.env
