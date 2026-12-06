@@ -1,6 +1,6 @@
 #Importar la librería
 from fastapi import FastAPI
-from servicio import construir_saludo
+from app.services.saludo import construir_saludo
 
 #Crear la aplicación, el objeto APP que irá cogiendo las rutas
 app = FastAPI()
